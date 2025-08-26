@@ -1,0 +1,43 @@
+{
+  "short_name": "Jemgo Market",
+  "dir": "auto",
+  "name": "Jemgo Market",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "display": "standalone",
+  "screenshots": [
+    {
+      "src": "https://pwa.xyz/g7yRGrtGUTYpsif7GqXk%2FXclodEeGHXPnObl.jpg?alt=media&amp;token=1e2fe84e-29c2-48ff-aed7-1e3215c069fc",
+      "type": "image/jpeg",
+      "sizes": "900x1600"
+    }
+  ],
+  "start_url": "https://www.jemgomarket.com/?launchedfrom=homescreen",
+  "scope": "https://www.jemgomarket.com/",
+  "id": "https://www.jemgomarket.com/Ik4y0Yi0bq39A3ejiBQI",
+  "prefer_related_applications": false,
+  "icons": [
+    {
+      "src": "https://pwa.xyz/g7yRGrtGUTYpsif7GqXk%2FhQUgrvapNfZzjAp.png?alt=media&amp;token=b0769065-4438-4c89-9df2-9013d6d412fc",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "https://pwa.xyz/g7yRGrtGUTYpsif7GqXk%2FCkicrXqsPHwRQOa.png?alt=media&amp;token=a53c6466-941a-41dc-978c-1d1df6f319d6",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "protocol_handlers": [
+    {
+      "protocol": "web+pwa",
+      "url": "https://www.jemgomarket.com/?launchedfrom=homescreen&amp;pwaprotocolredirect=%s"
+    },
+    {
+      "protocol": "web+jemgomarket",
+      "url": "https://www.jemgomarket.com/?launchedfrom=homescreen&amp;pwaprotocolredirect=%s"
+    }
+  ]
+}
